@@ -1,0 +1,84 @@
+# === Validator Pengadaan v3.3 ===
+# Tested 30 Jun 2026 - Perpres 46/2025
+# JANGAN push data privat!
+
+# --- DATA PRIVAT (WAJIB DI-IGNORE) ---
+# Regulasi & dokumen uji (internal instansi)
+data/referensi/
+data/uji/
+output/
+
+# File dokumen (berat & sensitif)
+*.docx
+*.pdf
+*.xlsx
+*.xls
+
+# --- DATABASE & MODEL (bisa rebuild) ---
+chroma_db/
+*.sqlite3
+*.parquet
+*.db
+
+# Model lokal Ollama
+*.gguf
+*.bin
+
+# Cache HuggingFace
+.cache/
+huggingface/
+models/
+
+# --- CONFIG LOKAL ---
+# Prompt bisa beda tiap PPK (jangan push yang aktif)
+config/prompt.txt
+# Tapi izinkan template
+!config/prompt.default.txt
+
+# --- PYTHON ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+env.bak/
+venv.bak/
+
+# --- LOGS & OS ---
+*.log
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
