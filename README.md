@@ -112,7 +112,7 @@ graph LR
 #### 1️⃣ Clone Repository
 ```bash
 git clone https://github.com/duhemen/validator.git
-cd validator-pengadaan
+cd validator
 ```
 
 #### 2️⃣ Setup Environment
